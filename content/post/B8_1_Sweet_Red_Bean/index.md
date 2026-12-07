@@ -51,14 +51,14 @@ toc: true
 **Ingredients for a 24-oz pint:**
 - Adzuki beans (140 g)
 - Soy beverage, unsweetened (1 &frac58; cups)
-- Honey (2 tbsp)
+- Honey (2 tbsps)
 - Monkfruit sweetner with allulose (&frac14; cup)
 - Vanilla extract (1 tsp)
 - Salt (&frac14; tsp)
 - Xanthan gum (&frac14; tsp)
 
 **Instructions:**
-1. Cook raw adzuki beans in water until soft. Alternatively, red bean paste can be used directly in step 2.
+1. Cook raw adzuki beans in water until soft. Alternatively, red bean paste can be used directly in Step 2.
 2. Blend everything together.
 3. Freeze for 24 hours.
 4. Spin on LITE ICE CREAM (push down and re-spin if needed).
@@ -75,7 +75,7 @@ This pint tastes like a very classic sweet (but not too sweet) Chinese red bean 
 
 **The Good (what went well):**
 - Honey is the secret ingredient: The subtle fragrance of honey, combined with its sweetness and velvety texture, really elevates the earthier red bean taste.
-- Soy and Bean: Soy milk works better than regular milk in this recipe! Lean into the bean! 
+- Soy and bean: Soy milk works better than regular milk in this recipe! Lean into the bean! 
 
 **The Bad (lessons learned):**
 - Very minor bitter aftertaste: I think this is from the red bean skin that I left on. A lot of nutrients are in the skin so I tend to keep them when blending.
